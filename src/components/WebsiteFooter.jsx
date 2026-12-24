@@ -41,7 +41,7 @@ function WebsiteFooter() {
       </div>
 
       <div className="footer-bottom">
-        © {new Date().getFullYear()} Bab-ul-Ilm School. All Rights Reserved.
+        © {new Date().getFullYear()} Bab-ul-Ilm School. Developed by Toseef ajmal.
       </div>
     </footer>
   )
